@@ -13,7 +13,7 @@ plugins {
 }
 
 // Set as appropriate for your organization
-group = "com.yourorg"
+group = "com.github.scto.rewrite.recipes"
 description = "Rewrite recipes."
 
 dependencies {
